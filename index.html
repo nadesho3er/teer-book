@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<!--
+  Teer Book download page. Plain HTML, no scripts, no trackers, no external
+  fonts: loads fast on a slow phone connection.
+
+  ON EVERY RELEASE: upload teer-book.apk as a new GitHub Release (the
+  Download link always serves the latest one) and update the version/date/
+  size line marked RELEASE. See website/README.md.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teer Book – download</title>
+  <meta name="description" content="Teer Book: offline ticket book for licensed Shillong Teer counters. Download the Android app.">
+  <meta name="theme-color" content="#00695C">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --accent: #00695C;
+      --accent-dark: #08504A;
+      --accent-soft: #D9F3EF;
+      --text: #1B1F1E;
+      --muted: #5A6462;
+      --line: #E2E7E6;
+      --bg: #F6F8F8;
+      --card: #FFFFFF;
+      --warn-bg: #FFF4DB;
+      --warn-line: #E9C46A;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main { max-width: 640px; margin: 0 auto; padding: 0 16px 48px; }
+    header.hero {
+      background: var(--accent);
+      color: #fff;
+      padding: 32px 16px 28px;
+      text-align: center;
+    }
+    .hero img { width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 0 0 3px rgba(255,255,255,0.35); }
+    .hero h1 { margin: 12px 0 4px; font-size: 30px; letter-spacing: -0.01em; }
+    .hero p { margin: 0 auto; max-width: 30em; opacity: 0.92; }
+    .download {
+      display: block;
+      margin: 24px auto 8px;
+      max-width: 360px;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: #fff;
+      color: var(--accent-dark);
+      font-size: 20px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+    }
+    .download:active { transform: translateY(1px); }
+    .download:focus-visible { outline: 3px solid #FFD54F; outline-offset: 3px; }
+    .meta { font-size: 14px; opacity: 0.9; margin: 0; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 16px;
+    }
+    h2 { font-size: 20px; margin: 0 0 12px; }
+    ol, ul { padding-left: 1.3em; margin: 0; }
+    li { margin: 6px 0; }
+    .features { list-style: none; padding: 0; }
+    .features li { display: flex; gap: 12px; align-items: flex-start; margin: 10px 0; }
+    .features span[aria-hidden] {
+      flex: none;
+      width: 32px; height: 32px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      display: grid; place-items: center;
+      font-weight: 700;
+    }
+    .note {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 12px;
+    }
+    .price { font-size: 28px; font-weight: 700; color: var(--accent-dark); margin: 0; }
+    a { color: var(--accent); }
+    .wa {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    code {
+      font-family: ui-monospace, "Roboto Mono", monospace;
+      font-size: 12px;
+      word-break: break-all;
+      background: var(--bg);
+      padding: 2px 4px;
+      border-radius: 4px;
+    }
+    details summary { cursor: pointer; font-weight: 600; }
+    footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <img src="icon.svg" alt="" width="88" height="88">
+    <h1>Teer Book</h1>
+    <p>The ticket book for Shillong Teer counters. Take tickets, see your book, find winners and send reports to your boss. Works without internet.</p>
+
+    <a class="download" href="https://github.com/nadesho3er/teer-book/releases/latest/download/teer-book.apk">
+      ⬇ Download for Android
+    </a>
+    <!-- RELEASE: version, date and size -->
+    <p class="meta">Version 0.1.0 · December 2026 · about 63 MB</p>
+    <p class="meta">7 days free, then ₹50 a month</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="what">
+      <h2 id="what">What it does</h2>
+      <ul class="features">
+        <li><span aria-hidden="true">✎</span><div><strong>Fast tickets.</strong> Big keypad, or paste bets straight from WhatsApp: <em>47=20</em>, <em>84.34.04=10</em>, house, ending and group bets.</div></li>
+        <li><span aria-hidden="true">▦</span><div><strong>Live book.</strong> The 00–99 grid shows how much you'd pay on every number, before the draw.</div></li>
+        <li><span aria-hidden="true">✓</span><div><strong>Results and winners.</strong> Enter FR and SR, see every winner and payout, mark them paid.</div></li>
+        <li><span aria-hidden="true">⇄</span><div><strong>Pass on to your boss.</strong> Send what's over your limit as a signed PDF on WhatsApp. Bosses receive sheets from their own bookies in the same app.</div></li>
+        <li><span aria-hidden="true">🔒</span><div><strong>Your data stays on your phone.</strong> No account, no internet, no ads. Optional PIN and encrypted backups.</div></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="install">
+      <h2 id="install">How to install</h2>
+      <ol>
+        <li>Tap <strong>Download for Android</strong> above.</li>
+        <li>When it has downloaded, tap the file to open it.</li>
+        <li>If Android says it can't install unknown apps: tap <strong>Settings</strong>, turn on <strong>Allow from this source</strong>, and go back.</li>
+        <li>Tap <strong>Install</strong>.</li>
+        <li>If Play Protect warns you: tap <strong>More details</strong> → <strong>Install anyway</strong>. This is normal for apps that are not on the Play Store.</li>
+        <li>Tap <strong>Open</strong>, then <strong>Get started</strong>.</li>
+      </ol>
+      <div class="note">
+        <strong>Updating?</strong> Just install the new file over the old app.
+        <strong>Don't uninstall first</strong>: uninstalling deletes your tickets.
+      </div>
+    </section>
+
+    <section aria-labelledby="price">
+      <h2 id="price">Price</h2>
+      <p class="price">₹50 / month</p>
+      <p>Every feature included. The first 7 days are free. To continue, open
+        Settings → Subscription → <strong>Ask for code on WhatsApp</strong>.
+        Pay by UPI and you get an activation code back on WhatsApp.</p>
+    </section>
+
+    <section aria-labelledby="help">
+      <h2 id="help">Help</h2>
+      <p>Questions, or trouble installing? Message us on WhatsApp.</p>
+      <a class="wa" href="https://wa.me/917086915326?text=Hello%2C%20I%20need%20help%20with%20Teer%20Book.">WhatsApp +91 70869 15326</a>
+    </section>
+
+    <section aria-labelledby="safe">
+      <h2 id="safe">Stay safe</h2>
+      <p>Only install Teer Book from this page or from our own WhatsApp number.
+        A copy from anywhere else could be fake.</p>
+      <details>
+        <summary>For checking the app's signature</summary>
+        <p>The real Teer Book is signed with this certificate (SHA-256):</p>
+        <p><code>31:6E:65:FD:4C:63:C1:74:28:9C:18:3D:EB:60:B3:6C:B4:84:70:E1:25:97:8E:1A:FA:1E:8E:BB:54:AB:7A:8A</code></p>
+      </details>
+    </section>
+
+    <section aria-labelledby="privacy">
+      <h2 id="privacy">Privacy</h2>
+      <p>All your tickets, results and reports stay on your phone. The app has
+        no internet permission and sends nothing anywhere. Data leaves your
+        phone only when you share it yourself (a report, a sheet, a backup).
+        This website has no cookies and no tracking.</p>
+    </section>
+
+    <footer>
+      <p>Teer Book is a ledger for record keeping by licensed Teer counters.
+        It does not take or hold money. Follow your local laws.</p>
+    </footer>
+  </main>
+</body>
+</html>
